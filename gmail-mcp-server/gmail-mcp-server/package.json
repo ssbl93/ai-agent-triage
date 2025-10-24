@@ -1,0 +1,22 @@
+{
+  "name": "gmail-mcp-server",
+  "version": "1.0.0",
+  "description": "Gmail MCP Server for Email Triage Assistant",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "dependencies": {
+    "mcp-lite": "^0.3.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250513.0",
+    "wrangler": "^4.19.1",
+    "typescript": "^5.8.3"
+  }
+}
+
